@@ -1,3 +1,5 @@
+_This page lists the contributors and their contributions. Details contain Github Username, Full Name._
+
 ## Contributors
 
 * [aaronworsnop](https://github.com/aaronworsnop) - Aaron Worsnop
